@@ -1,0 +1,775 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio | Fikri Suhendi</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        section {
+            padding-top: 90px;
+            padding-bottom: 80px;
+        }
+
+        .navbar {
+            box-shadow: 0 5px 15px rgba(0, 0, 0, .15);
+        }
+
+        .jumbotron {
+            background: linear-gradient(135deg, #0d6efd, #6ea8fe);
+            color: white;
+            text-align: center;
+            padding-top: 130px;
+            padding-bottom: 120px;
+        }
+
+        .profile-img {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid white;
+            box-shadow: 0 10px 25px rgba(0,0,0,.25);
+            margin-bottom: 25px;
+        }
+
+        .btn-custom{
+            border-radius:50px;
+            padding:12px 35px;
+            font-weight:bold;
+        }
+
+        .section-title{
+            font-weight:bold;
+            margin-bottom:40px;
+        }
+
+        #about p{
+            font-size:18px;
+            line-height:32px;
+            text-align:justify;
+        }
+
+        #projects{
+            background:#f8f9fa;
+        }
+
+        .card{
+            border:none;
+            overflow:hidden;
+            transition:.4s;
+            box-shadow:0 5px 20px rgba(0,0,0,.1);
+        }
+
+        .card img{
+            height:230px;
+            object-fit:cover;
+        }
+
+        .card:hover{
+            transform:translateY(-12px);
+            box-shadow:0 20px 40px rgba(0,0,0,.2);
+        }
+
+        .card-title{
+            font-weight:bold;
+        }
+
+        .contact-box{
+            background:white;
+            padding:35px;
+            border-radius:20px;
+            box-shadow:0 10px 30px rgba(0,0,0,.1);
+        }
+
+        footer{
+            background:#0d6efd;
+            color:white;
+            text-align:center;
+            padding:35px 0;
+        }
+
+        footer a{
+            color:white;
+            margin:0 12px;
+            font-size:28px;
+            transition:.3s;
+        }
+
+        footer a:hover{
+            color:yellow;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="#">
+Fikri.S
+</a>
+
+<button class="navbar-toggler" type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navbarNav">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link active" href="#home">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#about">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#projects">Projects</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contact">Contact</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- Hero -->
+
+<section id="home" class="jumbotron">
+
+<div class="container">
+
+<img src="img/kira.jpg.jpg"
+class="profile-img"
+alt="Profile">
+
+<h1 class="display-4 fw-bold"
+data-aos="fade-down">
+
+Fikri Suhendi
+
+</h1>
+
+<p class="lead mb-4"
+data-aos="fade-up">
+
+Financial Advisor |
+Financial Analyst
+
+</p>
+
+<a href="#projects"
+class="btn btn-light btn-lg btn-custom"
+data-aos="zoom-in">
+
+View My Projects
+
+</a>
+
+</div>
+
+</section>
+<!-- ================= ABOUT ================= -->
+
+<section id="about">
+
+    <div class="container">
+
+        <div class="row text-center mb-5">
+
+            <div class="col">
+
+                <h2 class="section-title" data-aos="fade-down">
+                    About Me
+                </h2>
+
+            </div>
+
+        </div>
+
+        <div class="row justify-content-center align-items-center">
+
+            <div class="col-lg-5 mb-4" data-aos="fade-right">
+
+                <img src="img/kira.jpg.jpg"
+                    class="img-fluid rounded-4 shadow">
+
+            </div>
+
+            <div class="col-lg-6" data-aos="fade-left">
+
+                <h3 class="fw-bold text-primary mb-3">
+                    Hello, I'm Fikri Suhendi
+                </h3>
+
+                <p>
+
+                    Saya adalah seorang Financial Advisor dan Financial
+                    Analyst yang memiliki ketertarikan dalam bidang
+                    analisis keuangan, investasi, manajemen risiko,
+                    serta pengolahan data menggunakan Microsoft Excel,
+                    Power BI, dan berbagai tools analisis lainnya.
+
+                </p>
+
+                <p>
+
+                    Saya percaya bahwa keputusan bisnis yang baik
+                    selalu didukung oleh data yang akurat.
+                    Oleh karena itu saya terus mengembangkan kemampuan
+                    dalam financial modelling, budgeting,
+                    forecasting, hingga visualisasi data.
+
+                </p>
+
+                <div class="row mt-4">
+
+                    <div class="col-6">
+
+                        <h5 class="fw-bold text-primary">
+                            3+
+                        </h5>
+
+                        <p>
+                            Years Experience
+                        </p>
+
+                    </div>
+
+                    <div class="col-6">
+
+                        <h5 class="fw-bold text-primary">
+                            15+
+                        </h5>
+
+                        <p>
+                            Completed Projects
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= PROJECT ================= -->
+
+<section id="projects">
+
+<div class="container">
+
+<div class="row text-center mb-5">
+
+<div class="col">
+
+<h2 class="section-title"
+data-aos="fade-down">
+
+Projects
+
+</h2>
+
+</div>
+
+</div>
+
+<div class="row g-4">
+
+<!-- CARD 1 -->
+
+<div class="col-lg-4 col-md-6"
+data-aos="zoom-in">
+
+<div class="card h-100">
+
+<img src="img/1.jpg"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5 class="card-title">
+
+Financial Dashboard
+
+</h5>
+
+<p class="card-text">
+
+Dashboard laporan keuangan
+menggunakan Microsoft Excel
+dan Power BI untuk membantu
+monitoring performa perusahaan.
+
+</p>
+
+<a href="#"
+class="btn btn-outline-primary">
+
+Read More
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- CARD 2 -->
+
+<div class="col-lg-4 col-md-6"
+data-aos="zoom-in"
+data-aos-delay="200">
+
+<div class="card h-100">
+
+<img src="img/2.jpg"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5 class="card-title">
+
+Budget Planning
+
+</h5>
+
+<p class="card-text">
+
+Pembuatan sistem budgeting
+dan forecasting agar proses
+perencanaan keuangan menjadi
+lebih efektif.
+
+</p>
+
+<a href="#"
+class="btn btn-outline-primary">
+
+Read More
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- CARD 3 -->
+
+<div class="col-lg-4 col-md-6"
+data-aos="zoom-in"
+data-aos-delay="400">
+
+<div class="card h-100">
+
+<img src="img/3.jpg"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5 class="card-title">
+
+Investment Analysis
+
+</h5>
+
+<p class="card-text">
+
+Analisis investasi menggunakan
+berbagai metode valuasi,
+rasio keuangan, serta
+analisis risiko.
+
+</p>
+
+<a href="#"
+class="btn btn-outline-primary">
+
+Read More
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+<!-- CARD 4 -->
+
+<div class="col-lg-4 col-md-6"
+data-aos="zoom-in">
+
+<div class="card h-100">
+
+<img src="img/4.jpg"
+class="card-img-top"
+alt="Project 4">
+
+<div class="card-body">
+
+<h5 class="card-title">
+Financial Report
+</h5>
+
+<p class="card-text">
+Penyusunan laporan keuangan bulanan
+beserta analisis profit dan cash flow
+untuk membantu pengambilan keputusan.
+</p>
+
+<a href="#" class="btn btn-outline-primary">
+Read More
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- CARD 5 -->
+
+<div class="col-lg-4 col-md-6"
+data-aos="zoom-in"
+data-aos-delay="200">
+
+<div class="card h-100">
+
+<img src="img/5.jpg"
+class="card-img-top"
+alt="Project 5">
+
+<div class="card-body">
+
+<h5 class="card-title">
+Business Analysis
+</h5>
+
+<p class="card-text">
+Analisis performa bisnis menggunakan
+KPI, grafik, dashboard interaktif,
+dan berbagai indikator keuangan.
+</p>
+
+<a href="#" class="btn btn-outline-primary">
+Read More
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- CARD 6 -->
+
+<div class="col-lg-4 col-md-6"
+data-aos="zoom-in"
+data-aos-delay="400">
+
+<div class="card h-100">
+
+<img src="img/6.jpg"
+class="card-img-top"
+alt="Project 6">
+
+<div class="card-body">
+
+<h5 class="card-title">
+Risk Management
+</h5>
+
+<p class="card-text">
+Perhitungan risiko investasi,
+analisis sensitivitas,
+dan evaluasi strategi keuangan.
+</p>
+
+<a href="#" class="btn btn-outline-primary">
+Read More
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Statistik -->
+
+<div class="row text-center mt-5">
+
+<div class="col-md-3 mb-4" data-aos="fade-up">
+
+<h1 class="text-primary fw-bold">
+20+
+</h1>
+
+<p>Projects</p>
+
+</div>
+
+<div class="col-md-3 mb-4" data-aos="fade-up" data-aos-delay="100">
+
+<h1 class="text-primary fw-bold">
+15+
+</h1>
+
+<p>Clients</p>
+
+</div>
+
+<div class="col-md-3 mb-4" data-aos="fade-up" data-aos-delay="200">
+
+<h1 class="text-primary fw-bold">
+3+
+</h1>
+
+<p>Years Experience</p>
+
+</div>
+
+<div class="col-md-3 mb-4" data-aos="fade-up" data-aos-delay="300">
+
+<h1 class="text-primary fw-bold">
+100%
+</h1>
+
+<p>Commitment</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact">
+
+<div class="container">
+
+<div class="row text-center mb-5">
+
+<div class="col">
+
+<h2 class="section-title"
+data-aos="fade-down">
+
+Contact Me
+
+</h2>
+
+</div>
+
+</div>
+
+<div class="row justify-content-center">
+
+<div class="col-lg-8"
+data-aos="fade-up">
+
+<div class="contact-box">
+
+<form>
+
+<div class="mb-3">
+
+<label class="form-label">
+Full Name
+</label>
+
+<input
+type="text"
+class="form-control"
+placeholder="Enter your name">
+
+</div>
+
+<div class="mb-3">
+
+<label class="form-label">
+Email
+</label>
+
+<input
+type="email"
+class="form-control"
+placeholder="example@email.com">
+
+</div>
+
+<div class="mb-3">
+
+<label class="form-label">
+Subject
+</label>
+
+<input
+type="text"
+class="form-control"
+placeholder="Subject">
+
+</div>
+
+<div class="mb-3">
+
+<label class="form-label">
+Message
+</label>
+
+<textarea
+rows="5"
+class="form-control"
+placeholder="Write your message..."></textarea>
+
+</div>
+
+<button
+class="btn btn-primary btn-custom">
+
+Send Message
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="container">
+
+        <h3 class="fw-bold mb-3"
+            data-aos="fade-up">
+
+            Fikri Suhendi
+
+        </h3>
+
+        <p data-aos="fade-up" data-aos-delay="100">
+
+            Financial Advisor | Financial Analyst
+
+        </p>
+
+        <!-- Social Media -->
+
+        <div class="mb-4"
+             data-aos="zoom-in"
+             data-aos-delay="200">
+
+            <a href="https://www.facebook.com/share/1EXr6nuAEK/">
+                <i class="bi bi-facebook"></i>
+            </a>
+
+            <a href="https://www.instagram.com/fikrisuhendi?igsh=MTFocnJnYnl0bW1wcw==">
+                <i class="bi bi-instagram"></i>
+            </a>
+
+            <a href="6285156951453">
+                <i class="bi bi-whatsapp"></i>
+            </a>
+
+            <a href="#">
+                <i class="bi bi-github"></i>
+            </a>
+
+            <a href="fikrisuhendi01@gmail.com">
+                <i class="bi bi-envelope-fill"></i>
+            </a>
+
+        </div>
+
+        <hr class="border-light">
+
+        <p class="mb-0">
+
+            © 2026 Fikri Suhendi.
+            All Rights Reserved.
+
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+
+AOS.init({
+
+    duration:1000,
+
+    once:true
+
+});
+
+</script>
+
+</body>
+
+</html>
